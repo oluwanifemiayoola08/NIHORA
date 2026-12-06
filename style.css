@@ -8,6 +8,7 @@
 .home-page {
     min-height: 100vh;
     background-color: #f5f0e8;
+    padding-top: 50px;
     
 }
 
@@ -24,6 +25,7 @@
     transition: slide 4s ease-in ;
     z-index: 100;
     padding: 10px 30px;
+    position: fixed;
    
     /* top: 0; */
     width: 100vw;
@@ -266,7 +268,7 @@
     }
 
     .right{
-        
+
     }
 }
 
