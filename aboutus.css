@@ -12,7 +12,12 @@ body{
 .about-home-page{
     background-color: #f5f0e8;
     height: 100vh;
+    display: none;
     
+}
+
+.about-show{
+    display: block;
 }
 /* .header{
     background-color: #35251e;
@@ -94,7 +99,7 @@ body{
     justify-content: space-between;
     align-items: center;
     padding: 13px;
-    margin: 10px;
+    /* margin: 10px; */
 }
 @media screen and (max-width:640px) {
     .about-up>h1{

@@ -11,14 +11,53 @@
     
 }
 
+.home-page-remove{
+    display: none;
+}
+
 .header {
     background-color: #35251e;
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
     padding: 10px;
+    transition: slide 4s ease-in ;
+    z-index: 100;
+    padding: 10px 30px;
+   
+    /* top: 0; */
+    width: 100vw;
+  
     /* margin: 10px; */
     /* border-radius: 10px; */
+    
+}
+
+
+@media screen and(max-width:768px) {
+    .text1{
+        font-size: xx-small;
+    }
+}
+
+.header-top{
+    position:fixed;
+    top: 0;
+}
+
+.btn{
+    padding: 10px 20px;
+    border-radius: 999px;
+    background-color: transparent;
+    
+    outline: none;
+    border: none;
+}
+
+
+.btn-active{
+    outline: 1px;
+    border: 1px solid gainsboro;
     
 }
 
@@ -92,7 +131,8 @@
     justify-content: space-between;
     align-items: center;
     padding: 13px;
-    margin: 10px;
+  
+     /* margin-top: 60px; */
 }
 
 .rightside {
@@ -113,8 +153,8 @@
     position: relative;
     isolation: isolate;
     min-height: 100vh;
+    display: none;
 }
-
 .contact-page::before {
     content: "";
     position: fixed;
@@ -125,11 +165,26 @@
     z-index: -1;
 }
 
+.contact-show{
+    display: block;
+}
+.contact-page{
+    margin-top: 50px;
+    padding-top: 30px;
+    position: relative;
+    overflow: hidden;
+    transform: scale(1.1);
+    z-index: 1;
+}
+
+
+
 .hero-txt {
     display: flex;
     justify-content: center;
     text-align: center;
     font-size: 50px;
+    padding-top: 30px;
 }
 
 .hero-container {
@@ -137,6 +192,7 @@
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    padding: 20px;
 }
 
 .con-msg {
@@ -166,7 +222,7 @@
     font-weight: 600;
     letter-spacing: 0.15em;
     text-transform: uppercase;
-    color: #865353;
+    color: #e4e4e4;
 }
 
 .value {
@@ -178,7 +234,7 @@
 
 @media screen and (max-width: 640px) {
     .text1 {
-        font-size: 20px;
+        font-size: 10px;
     }
 
     .text2,
@@ -197,6 +253,20 @@
 
     .down > p {
         font-size: 15px;
+    }
+
+    .header{
+        padding: 20px 8px;
+    }
+
+    .btn{
+        font-size: x-small;
+        padding: 1px ;
+        
+    }
+
+    .right{
+        
     }
 }
 
