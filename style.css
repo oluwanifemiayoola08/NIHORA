@@ -8,7 +8,7 @@
 .home-page {
     min-height: 100vh;
     background-color: #f5f0e8;
-    height:100vh;
+    
 }
 
 .header {
@@ -36,7 +36,7 @@
 }
 
 .text2 {
-    color: #6b4937;
+    color: #ffffff;
 }
 
 .text2,
@@ -83,6 +83,7 @@
     border: 1px solid #35251e;
     color: #6b4937;
     cursor: pointer;
+    color: white;
 }
 
 .hero {
