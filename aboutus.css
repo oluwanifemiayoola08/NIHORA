@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: arial, sans-serif;
+}
+.home-page{
+    background-color: #f5f0e8;
+}
+.header{
+    background-color: #35251e;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+@media screen and (max-width:640px) {
+    .text1{
+        font-size: 20px;
+    }
+    .text2{
+        font-size: 10px;
+    }
+    .text3{
+        font-size: 10px;
+    }
+    .text4{
+        font-size: 10px;
+    }
+}
+.text1{
+    color: #fffdf9;
+    text-decoration: none;
+}
+.text2{
+    color: #fffdf9;
+    text-decoration: none;
+    cursor: pointer;
+}
+.text3{
+    color: #6b4937;
+     text-decoration: none;
+     cursor: pointer;
+}
+.text4{
+    color: #fffdf9;
+     text-decoration: none;
+     cursor: pointer;
+}
+.right{
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    gap: 20px;
+}
+.up{
+    color: #35251e;
+    gap: 20px;
+    margin-top: 20px;
+    margin-left: 15px;
+    margin-bottom: 20px;
+}
+.up>h1{
+    font-size: 58px;
+}
+.down{
+    color: #35251e;
+    gap: 20px;
+    margin-top: 20px;
+    margin-left: 15px;
+    margin-bottom: 20px; 
+}
+.down>p{
+    font-size: 22px;
+}
+.hero{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px;
+    margin: 10px;
+}
+@media screen and (max-width:640px) {
+    .up>h1{
+        font-size: 40px;
+    }
+    .down>p{
+        font-size: 15px;
+    }
+}
+@media screen and (max-width:600px) {
+    .hero{
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        justify-content: center;
+    }
+}
+.rightside{
+    width: 300px;
+    height: 300px;
+    border-radius: 30px;
+    justify-self: end;
+}
+.rightside>img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 30px;
+}
+@media screen and (max-width:600px) {
+    .rightside{
+        justify-self: center;
+    }
+}
